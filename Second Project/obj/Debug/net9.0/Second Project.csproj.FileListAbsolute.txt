@@ -1,0 +1,14 @@
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\bin\Debug\net9.0\Second Project.exe
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\bin\Debug\net9.0\Second Project.deps.json
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\bin\Debug\net9.0\Second Project.runtimeconfig.json
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\bin\Debug\net9.0\Second Project.dll
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\bin\Debug\net9.0\Second Project.pdb
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.GeneratedMSBuildEditorConfig.editorconfig
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.AssemblyInfoInputs.cache
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.AssemblyInfo.cs
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.csproj.CoreCompileInputs.cache
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.dll
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\refint\Second Project.dll
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.pdb
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\Second Project.genruntimeconfig.cache
+E:\Back-end\Assignment C#\Assignment  OOP 6\Second Project\obj\Debug\net9.0\ref\Second Project.dll
